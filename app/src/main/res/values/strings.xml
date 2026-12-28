@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bulk WA Sender</string>
+    <string name="accessibility_service_label">Bulk WA Auto-Sender</string>
+    <string name="accessibility_service_description">Helps Bulk WA Sender automatically tap the Send button inside WhatsApp or WhatsApp Business when you start a campaign. Does not read or send any data externally.</string>
+</resources>
